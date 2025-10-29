@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "cognitive-layers-agent"
+version = "0.1.0"
+description = "A meeting scheduler agent with a cognitive architecture."
+authors = ["Your Name <you@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+google-generativeai = "^0.4.0"
+pydantic = "^2.4.2"
+python-dotenv = "^1.0.0"
+mcp = {path = "../mcp"} # Assuming mcp is a local library
+
+[tool.poetry.dev-dependencies]
+pytest = "^7.4.2"

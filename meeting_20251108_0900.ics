@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cognitive Layers Agent//Meeting Scheduler//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:96494ad4-e9a6-4dec-b411-7a7ccc9f11e5
+DTSTART:20251108T090000Z
+DTEND:20251108T100000Z
+DTSTAMP:20251029T090200Z
+CREATED:20251029T090200Z
+SUMMARY:celebrate Bhavya's Birthday
+DESCRIPTION:Meeting scheduled via Cognitive Layers Agent - celebrate Bhavya's Birthday
+LOCATION:Virtual Meeting
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+ATTENDEE;CN=Km Airtel:mailto:km.airtel@example.com
+ATTENDEE;CN=Vaishnavi:mailto:vaishnavi@example.com
+ATTENDEE;CN=Pavan Ramesh:mailto:pavan.ramesh@example.com
+END:VEVENT
+END:VCALENDAR

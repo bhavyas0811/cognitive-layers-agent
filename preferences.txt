@@ -1,0 +1,14 @@
+- Taylor Swift lives in Kansas City (CST/CDT).
+- Bhavya does not prefer late night calls (avoid local times 9 PM - 6 AM).
+- Vaishnavi is flexible with timings.
+- Pavan Ramesh's preferred email id is pavan.ramesh19@gmail.com.
+- Sruti's mental health is a priority; favor shorter meetings (30 min default) and avoid back-to-back scheduling.
+- John Smith prefers morning meetings (9 AM - 12 PM) and is located in New York (EST).
+- Sarah Johnson is flexible with timing but prefers avoiding Friday afternoons.
+- Mary Johnson's preferred email is mary.johnson@company.com and she's based in London (GMT).
+- Past meeting history: John Smith and Mary Johnson had a successful meeting last week at 10 AM UTC.
+- Akiko Tanaka is based in Tokyo, Japan (JST) and prefers meetings between 9 AM - 6 PM local time.
+- Pierre Dubois works from Paris, France (CET/CEST) and avoids early morning calls before 8 AM.
+- Raj Patel is located in Mumbai, India (IST) and is flexible but prefers afternoon meetings.
+- Alice Wong operates from Sydney, Australia (AEST/AEDT) and prefers morning meetings 8 AM - 11 AM local.
+- Carlos Rodriguez is in Mexico City (CST/CDT) and avoids late evening meetings after 7 PM.

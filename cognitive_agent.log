@@ -1,0 +1,89 @@
+2025-10-29 14:31:11,250 - gmail_service - INFO - Fetching new token
+2025-10-29 14:31:18,182 - google_auth_oauthlib.flow - INFO - "GET /?state=wWlTQty67qONgeYs3uy0mjk0QSPyXC&code=4/0Ab32j90qr5ce-Rxalgqmti4JSwR1JM56SIQzKIwsWNK3lg3tRaOZ0EETqgif5JqI7D8_7g&scope=https://www.googleapis.com/auth/gmail.readonly%20https://www.googleapis.com/auth/contacts.readonly%20https://www.googleapis.com/auth/gmail.send HTTP/1.1" 200 65
+2025-10-29 14:31:18,997 - gmail_service - INFO - Token saved to token.json
+2025-10-29 14:31:19,025 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-10-29 14:31:19,029 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-10-29 14:31:19,990 - gmail_service - INFO - Gmail service initialized for: bhavyas0811@gmail.com
+2025-10-29 14:31:19,991 - __main__ - INFO - Cognitive Meeting Scheduler Agent started.
+2025-10-29 14:31:39,941 - __main__ - INFO - Generating response from single LLM call...
+2025-10-29 14:31:44,015 - __main__ - INFO - RAW LLM RESPONSE:
+```json
+{
+  "reasoning": {
+    "perception": {
+      "thought": "Analyzing the user request: 'schedule a meeting with Km Airtel from Dubai, Vaishnavi from Bengaluru, and Pavan Ramesh from Tokyo to celebrate Bhavya's Birthday on 8th November 2025'.",
+      "extracted_data": {
+        "participants": [
+          {
+            "name": "Km Airtel",
+            "location": "Dubai"
+          },
+          {
+            "name": "Vaishnavi",
+            "location": "Bengaluru"
+          },
+          {
+            "name": "Pavan Ramesh",
+            "location": "Tokyo"
+          }
+        ],
+        "date": "2025-11-08",
+        "purpose": "celebrate Bhavya's Birthday"
+      }
+    },
+    "memory": {
+      "thought": "Checking memory and identifying timezones. Dubai is in GST (UTC+4), Bengaluru is in IST (UTC+5:30), Tokyo is in JST (UTC+9). I don't have email addresses for these participants yet.",
+      "known": {
+        "participants": [
+          {
+            "name": "Km Airtel",
+            "location": "Dubai",
+            "timezone": "GST (UTC+4)"
+          },
+          {
+            "name": "Vaishnavi",
+            "location": "Bengaluru",
+            "timezone": "IST (UTC+5:30)"
+          },
+          {
+            "name": "Pavan Ramesh",
+            "location": "Tokyo",
+            "timezone": "JST (UTC+9)"
+          }
+        ],
+        "date": "2025-11-08",
+        "purpose": "celebrate Bhavya's Birthday"
+      },
+      "missing": [
+        "email addresses"
+      ]
+    },
+    "planning": {
+      "thought": "I have extracted the participants with their locations, the date, and the purpose of the meeting. I have also identified the timezones for each location. The next step is to create the calendar invite (.ics file).",
+      "next_action": "Call 'create_calendar_invite' tool to generate the .ics file."
+    }
+  },
+  "decision": {
+    "decision_type": "tool_call",
+    "tool_name": "create_calendar_invite"
+  }
+}
+```
+
+2025-10-29 14:31:44,016 - __main__ - INFO - Stored new perception data in memory.
+2025-10-29 14:31:44,017 - __main__ - INFO - Continuing workflow from state: need_participant_setup
+2025-10-29 14:31:44,017 - __main__ - INFO - State-based decision: setup_participants
+2025-10-29 14:31:44,017 - __main__ - INFO - Continuing workflow from state: need_time_windows
+2025-10-29 14:31:44,017 - __main__ - INFO - State-based decision: generate_time_windows
+2025-10-29 14:31:44,020 - __main__ - INFO - Continuing workflow from state: need_availability_check
+2025-10-29 14:31:44,020 - __main__ - INFO - State-based decision: check_availability
+2025-10-29 14:31:44,020 - __main__ - INFO - Continuing workflow from state: ready_for_final_result
+2025-10-29 14:31:44,021 - __main__ - INFO - State-based decision: present_results
+2025-10-29 14:32:00,962 - __main__ - INFO - Continuing workflow from state: need_email_invites
+2025-10-29 14:32:00,962 - __main__ - INFO - State-based decision: send_email_invites
+2025-10-29 14:32:00,963 - gmail_service - INFO - Fetching contacts from Gmail address book...
+2025-10-29 14:32:01,752 - gmail_service - INFO - Retrieved 936 contacts
+2025-10-29 14:32:01,753 - gmail_service - INFO - Contact matching completed for 3 participants
+2025-10-29 14:32:27,494 - gmail_service - INFO - Attached .ics file: meeting_20251108_1000.ics
+2025-10-29 14:32:28,805 - __main__ - INFO - Continuing workflow from state: completed_with_invites
+2025-10-29 14:32:28,805 - __main__ - ERROR - Cannot proceed from state: completed_with_invites
