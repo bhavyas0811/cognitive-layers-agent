@@ -215,9 +215,6 @@ This section must contain the final, single decision based on your reasoning. It
     "tool_name": "create_calendar_invite"
   }}
 }}
-```
-
-"""
 
 class CognitiveAgent:
     def __init__(self, model_name="gemini-2.0-flash"):
